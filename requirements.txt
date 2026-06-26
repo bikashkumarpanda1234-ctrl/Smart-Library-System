@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pandas
+scikit-learn
+sentence-transformers
+faiss-cpu
+pytesseract
+torch
+transformers

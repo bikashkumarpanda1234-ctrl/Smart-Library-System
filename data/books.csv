@@ -1,0 +1,51 @@
+Book_ID,ISBN,Title,Author,Category,Publisher,Year,Language,Pages,Shelf,Availability
+B001,9780000001001,Sample Book 1,Author 1,Programming,Publisher 1,2016,English,210,A1,Available
+B002,9780000001002,Sample Book 2,Author 2,AI,Publisher 2,2017,English,220,A2,Available
+B003,9780000001003,Sample Book 3,Author 3,ML,Publisher 3,2018,English,230,A3,Available
+B004,9780000001004,Sample Book 4,Author 4,DBMS,Publisher 4,2019,English,240,A4,Issued
+B005,9780000001005,Sample Book 5,Author 5,Networking,Publisher 5,2020,English,250,A5,Available
+B006,9780000001006,Sample Book 6,Author 6,OS,Publisher 1,2021,English,260,A6,Available
+B007,9780000001007,Sample Book 7,Author 7,Data Science,Publisher 2,2022,English,270,A7,Available
+B008,9780000001008,Sample Book 8,Author 8,Computer Vision,Publisher 3,2023,English,280,A8,Issued
+B009,9780000001009,Sample Book 9,Author 9,Algorithms,Publisher 4,2024,English,290,A9,Available
+B010,9780000001010,Sample Book 10,Author 10,Software Engineering,Publisher 5,2025,English,300,A10,Available
+B011,9780000001011,Sample Book 11,Author 11,Programming,Publisher 1,2015,English,310,B1,Available
+B012,9780000001012,Sample Book 12,Author 12,AI,Publisher 2,2016,English,320,B2,Issued
+B013,9780000001013,Sample Book 13,Author 13,ML,Publisher 3,2017,English,330,B3,Available
+B014,9780000001014,Sample Book 14,Author 14,DBMS,Publisher 4,2018,English,340,B4,Available
+B015,9780000001015,Sample Book 15,Author 15,Networking,Publisher 5,2019,English,350,B5,Available
+B016,9780000001016,Sample Book 16,Author 16,OS,Publisher 1,2020,English,360,B6,Issued
+B017,9780000001017,Sample Book 17,Author 17,Data Science,Publisher 2,2021,English,370,B7,Available
+B018,9780000001018,Sample Book 18,Author 18,Computer Vision,Publisher 3,2022,English,380,B8,Available
+B019,9780000001019,Sample Book 19,Author 19,Algorithms,Publisher 4,2023,English,390,B9,Available
+B020,9780000001020,Sample Book 20,Author 20,Software Engineering,Publisher 5,2024,English,400,B10,Issued
+B021,9780000001021,Sample Book 21,Author 21,Programming,Publisher 1,2025,English,410,C1,Available
+B022,9780000001022,Sample Book 22,Author 22,AI,Publisher 2,2015,English,420,C2,Available
+B023,9780000001023,Sample Book 23,Author 23,ML,Publisher 3,2016,English,430,C3,Available
+B024,9780000001024,Sample Book 24,Author 24,DBMS,Publisher 4,2017,English,440,C4,Issued
+B025,9780000001025,Sample Book 25,Author 25,Networking,Publisher 5,2018,English,450,C5,Available
+B026,9780000001026,Sample Book 26,Author 26,OS,Publisher 1,2019,English,460,C6,Available
+B027,9780000001027,Sample Book 27,Author 27,Data Science,Publisher 2,2020,English,470,C7,Available
+B028,9780000001028,Sample Book 28,Author 28,Computer Vision,Publisher 3,2021,English,480,C8,Issued
+B029,9780000001029,Sample Book 29,Author 29,Algorithms,Publisher 4,2022,English,490,C9,Available
+B030,9780000001030,Sample Book 30,Author 30,Software Engineering,Publisher 5,2023,English,500,C10,Available
+B031,9780000001031,Sample Book 31,Author 31,Programming,Publisher 1,2024,English,510,D1,Available
+B032,9780000001032,Sample Book 32,Author 32,AI,Publisher 2,2025,English,520,D2,Issued
+B033,9780000001033,Sample Book 33,Author 33,ML,Publisher 3,2015,English,530,D3,Available
+B034,9780000001034,Sample Book 34,Author 34,DBMS,Publisher 4,2016,English,540,D4,Available
+B035,9780000001035,Sample Book 35,Author 35,Networking,Publisher 5,2017,English,550,D5,Available
+B036,9780000001036,Sample Book 36,Author 36,OS,Publisher 1,2018,English,560,D6,Issued
+B037,9780000001037,Sample Book 37,Author 37,Data Science,Publisher 2,2019,English,570,D7,Available
+B038,9780000001038,Sample Book 38,Author 38,Computer Vision,Publisher 3,2020,English,580,D8,Available
+B039,9780000001039,Sample Book 39,Author 39,Algorithms,Publisher 4,2021,English,590,D9,Available
+B040,9780000001040,Sample Book 40,Author 40,Software Engineering,Publisher 5,2022,English,600,D10,Issued
+B041,9780000001041,Sample Book 41,Author 41,Programming,Publisher 1,2023,English,610,E1,Available
+B042,9780000001042,Sample Book 42,Author 42,AI,Publisher 2,2024,English,620,E2,Available
+B043,9780000001043,Sample Book 43,Author 43,ML,Publisher 3,2025,English,630,E3,Available
+B044,9780000001044,Sample Book 44,Author 44,DBMS,Publisher 4,2015,English,640,E4,Issued
+B045,9780000001045,Sample Book 45,Author 45,Networking,Publisher 5,2016,English,650,E5,Available
+B046,9780000001046,Sample Book 46,Author 46,OS,Publisher 1,2017,English,660,E6,Available
+B047,9780000001047,Sample Book 47,Author 47,Data Science,Publisher 2,2018,English,670,E7,Available
+B048,9780000001048,Sample Book 48,Author 48,Computer Vision,Publisher 3,2019,English,680,E8,Issued
+B049,9780000001049,Sample Book 49,Author 49,Algorithms,Publisher 4,2020,English,690,E9,Available
+B050,9780000001050,Sample Book 50,Author 50,Software Engineering,Publisher 5,2021,English,700,E10,Available
